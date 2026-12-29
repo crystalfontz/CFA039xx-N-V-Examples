@@ -1,6 +1,6 @@
 /* ===========================================================================
 
- Crystalfontz CFA039A0-N-V module I2C / SPI communications example.
+ Crystalfontz CFA039xx-N-V module I2C / SPI communications example.
  This example is designed to run on a Seeeduino v4.2 development board.
  It should also run on an Arduino Uno with minimal (or no) changes.
 
@@ -29,22 +29,22 @@
 
 //interface selection (select one)
 //#define IFACE_SERIAL
-#define IFACE_I2C
-//#define IFACE_SPI
+//#define IFACE_I2C
+#define IFACE_SPI
 
 //SERIAL Interface connections
-// SEEEDUINO <-> CFA039A0-N-V
+// SEEEDUINO <-> CFA039xx-N-V
 // 
 
 //I2C Interface connections
-// SEEEDUNIO <-> CFA039A0-N-V
+// SEEEDUNIO <-> CFA039xx-N-V
 // SCL <-> H1-P4
 // SDA <-> H1-P3
 // PIN9 <-> H1-P13 (data ready)
 // GND <-> H1-P15 (ground)
 
 //SPI Interface connections
-// SEEEDUNIO <-> CFA039A0-N-V
+// SEEEDUNIO <-> CFA039xx-N-V
 // MOSI/PIN11 <-> H1-P8
 // MISO/PIN12 <-> H1-P7
 // SCK/PIN13 <-> H1-P10
@@ -92,7 +92,7 @@
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////
 
-//maximum CFA039A0 total packet length is 128 bytes, but we set a lower number here
+//maximum CFA039xx total packet length is 128 bytes, but we set a lower number here
 //so we dont use up all the Arduino/Seeduino's RAM.
 //this will need to be set higher if you do expect to send/recv packets larger than
 //the 64 bytes set here.

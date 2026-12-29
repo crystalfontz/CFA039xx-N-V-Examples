@@ -1,6 +1,6 @@
 /* ===========================================================================
 
- Crystalfontz  CFA039A0-N-V module I2C / SPI communications example.
+ Crystalfontz  CFA039xx-N-V module I2C / SPI communications example.
  This example is designed to run on a Seeeduino v4.2 development board.
  It should also run on an Arduino Uno with minimal (or no) changes.
 
